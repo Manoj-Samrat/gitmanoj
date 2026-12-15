@@ -1,0 +1,81 @@
+OrderID,OrderDate,CustomerName,City,Product,Category,Quantity,UnitPrice,Salesperson,PaymentMethod,Status,TotalAmount
+1002,2026-11-24,Neha Singh,Delhi,Printer Paper,Stationery,5,350.0,Ravi,UPI,Returned,1750.0
+1003,2026-02-22,Simran Kaur,Noida,Notebook,Stationery,7,72.0,Amit,Cash,Delivered,504.0
+1004,2026-04-30,Arjun Reddy,Pune,Laptop,Electronics,4,60500.0,Meera,UPI,Pending,242000.0
+1005,2026-10-29,Karan Malhotra,Delhi,Water Bottle,Accessories,3,525.0,Sonia,Card,Delivered,1575.0
+1006,2026-04-21,Amit Kumar,Noida,Mouse,Electronics,7,630.0,Sonia,Card,Cancelled,4410.0
+1007,2026-05-16,Priya Verma,Chandigarh,Bookshelf,Furniture,2,6825.0,Amit,Card,Returned,13650.0
+1008,2026-11-13,Isha Jain,Pune,Monitor,Electronics,2,10800.0,Nisha,UPI,Delivered,21600.0
+1009,2026-02-10,Sneha Kapoor,Noida,Office Chair,Furniture,5,8925.0,Nisha,Card,Delivered,44625.0
+1010,2026-07-09,Isha Jain,Ghaziabad,Pen Pack,Stationery,5,108.0,Kunal,UPI,Cancelled,540.0
+1011,2026-05-06,Ananya Das,Chandigarh,Office Chair,Furniture,5,9350.0,Ravi,Card,Delivered,46750.0
+1012,2026-04-28,Priya Verma,Jaipur,Office Chair,Furniture,5,7650.0,Ravi,Card,Delivered,38250.0
+1013,2026-09-13,Sahil Khan,Chandigarh,Keyboard,Electronics,5,1500.0,Ravi,Card,Returned,7500.0
+1014,2026-10-27,Riya Roy,Pune,Office Chair,Furniture,6,8500.0,Ravi,Net Banking,Delivered,51000.0
+1015,2026-01-25,Neha Singh,Gurugram,Pen Pack,Stationery,3,126.0,Kunal,Cash,Pending,378.0
+1016,2026-07-15,Tanya Bose,Chandigarh,Bookshelf,Furniture,5,7150.0,Amit,Cash,Returned,35750.0
+1017,2026-10-02,Karan Malhotra,Jaipur,Mouse,Electronics,5,735.0,Ravi,Net Banking,Delivered,3675.0
+1018,2026-05-15,Arjun Reddy,Gurugram,Bookshelf,Furniture,2,6500.0,Nisha,UPI,Delivered,13000.0
+1019,2026-07-11,Ananya Das,Mumbai,Water Bottle,Accessories,1,550.0,Sonia,Net Banking,Delivered,550.0
+1020,2026-02-27,Isha Jain,Faridabad,Monitor,Electronics,1,12000.0,Kunal,Cash,Delivered,12000.0
+1021,2026-09-06,Rahul Gupta,Mumbai,Water Bottle,Accessories,3,500.0,Nisha,Net Banking,Cancelled,1500.0
+1022,2026-03-26,Karan Malhotra,Mumbai,Backpack,Accessories,7,1800.0,Kunal,UPI,Returned,12600.0
+1023,2026-06-09,Sahil Khan,Jaipur,Desk,Furniture,8,10800.0,Ravi,UPI,Delivered,86400.0
+1024,2026-06-23,Aarav Sharma,Pune,Bookshelf,Furniture,4,7150.0,Ravi,Cash,Delivered,28600.0
+1025,2026-11-20,Priya Verma,Ghaziabad,Mouse,Electronics,1,700.0,Amit,UPI,Delivered,700.0
+1026,2026-09-06,Rohan Mehta,Mumbai,Keyboard,Electronics,8,1500.0,Meera,Net Banking,Delivered,12000.0
+1027,2026-02-18,Neha Singh,Lucknow,Smartphone,Electronics,7,23100.0,Meera,Cash,Returned,161700.0
+1028,2026-11-27,Neha Singh,Delhi,Office Chair,Furniture,6,7650.0,Ravi,UPI,Delivered,45900.0
+1029,2026-10-02,Manish Saini,Gurugram,Office Chair,Furniture,3,8500.0,Meera,UPI,Delivered,25500.0
+1030,2026-08-15,Simran Kaur,Noida,Laptop,Electronics,1,49500.0,Ravi,UPI,Pending,49500.0
+1031,2026-09-06,Kavya Nair,Ghaziabad,Backpack,Accessories,7,1620.0,Ravi,Net Banking,Delivered,11340.0
+1032,2026-07-19,Karan Malhotra,Chandigarh,Headphones,Electronics,7,2750.0,Nisha,Net Banking,Delivered,19250.0
+1033,2026-04-08,Pooja Yadav,Ghaziabad,Laptop,Electronics,1,55000.0,Amit,Cash,Cancelled,55000.0
+1034,2026-09-02,Arjun Reddy,Mumbai,Keyboard,Electronics,1,1650.0,Amit,UPI,Delivered,1650.0
+1035,2026-11-01,Rahul Gupta,Ghaziabad,Office Chair,Furniture,2,9350.0,Ravi,Cash,Cancelled,18700.0
+1036,2026-02-11,Riya Roy,Pune,Notebook,Stationery,6,80.0,Ravi,Card,Delivered,480.0
+1037,2026-05-16,Sahil Khan,Gurugram,Pen Pack,Stationery,5,126.0,Sonia,Cash,Delivered,630.0
+1038,2026-08-23,Tanya Bose,Pune,Mouse,Electronics,2,770.0,Ravi,Card,Delivered,1540.0
+1039,2026-06-28,Rahul Gupta,Ghaziabad,Smartphone,Electronics,5,22000.0,Meera,Card,Cancelled,110000.0
+1040,2026-09-28,Aarav Sharma,Mumbai,Headphones,Electronics,2,2500.0,Sonia,Cash,Delivered,5000.0
+1041,2026-10-11,Vikram Patel,Faridabad,Headphones,Electronics,4,2500.0,Ravi,Card,Cancelled,10000.0
+1042,2026-09-08,Karan Malhotra,Delhi,Mouse,Electronics,7,700.0,Amit,Cash,Delivered,4900.0
+1043,2026-03-08,Karan Malhotra,Gurugram,Printer Paper,Stationery,8,385.0,Nisha,Net Banking,Cancelled,3080.0
+1044,2026-01-05,Neha Singh,Noida,USB Cable,Accessories,3,275.0,Amit,Card,Cancelled,825.0
+1045,2026-10-10,Vikram Patel,Lucknow,Keyboard,Electronics,1,1500.0,Sonia,Cash,Delivered,1500.0
+1046,2026-04-18,Sneha Kapoor,Noida,Smartphone,Electronics,7,24200.0,Nisha,UPI,Delivered,169400.0
+1047,2026-03-25,Ananya Das,Lucknow,Laptop,Electronics,3,55000.0,Meera,UPI,Delivered,165000.0
+1048,2026-03-23,Neha Singh,Lucknow,Backpack,Accessories,1,1890.0,Ravi,UPI,Pending,1890.0
+1049,2026-06-29,Pooja Yadav,Ghaziabad,Monitor,Electronics,1,12000.0,Meera,Card,Delivered,12000.0
+1050,2026-02-05,Karan Malhotra,Jaipur,Pen Pack,Stationery,7,132.0,Sonia,Cash,Delivered,924.0
+1051,2026-05-14,Ananya Das,Pune,Headphones,Electronics,1,2250.0,Kunal,Net Banking,Delivered,2250.0
+1052,2026-06-10,Riya Roy,Pune,Bookshelf,Furniture,2,6825.0,Kunal,UPI,Delivered,13650.0
+1053,2026-01-23,Riya Roy,Delhi,Bookshelf,Furniture,4,6500.0,Meera,Cash,Returned,26000.0
+1054,2026-06-19,Tanya Bose,Jaipur,Pen Pack,Stationery,2,120.0,Kunal,Card,Returned,240.0
+1055,2026-07-29,Amit Kumar,Lucknow,Printer Paper,Stationery,5,385.0,Ravi,UPI,Pending,1925.0
+1056,2026-07-14,Ananya Das,Pune,Notebook,Stationery,5,84.0,Kunal,Cash,Delivered,420.0
+1057,2026-05-27,Rohan Mehta,Lucknow,Water Bottle,Accessories,6,525.0,Meera,Net Banking,Returned,3150.0
+1058,2026-04-20,Arjun Reddy,Chandigarh,Water Bottle,Accessories,3,450.0,Sonia,Card,Delivered,1350.0
+1059,2026-05-01,Pooja Yadav,Ghaziabad,Water Bottle,Accessories,4,500.0,Amit,Cash,Delivered,2000.0
+1060,2026-09-01,Tanya Bose,Noida,Desk,Furniture,7,13200.0,Ravi,Net Banking,Pending,92400.0
+1061,2026-07-24,Sneha Kapoor,Gurugram,Pen Pack,Stationery,1,108.0,Meera,UPI,Delivered,108.0
+1062,2026-09-23,Manish Saini,Delhi,Bookshelf,Furniture,4,5850.0,Meera,UPI,Pending,23400.0
+1063,2026-09-29,Simran Kaur,Pune,Smartphone,Electronics,8,24200.0,Nisha,Net Banking,Cancelled,193600.0
+1064,2026-08-17,Ananya Das,Chandigarh,Desk,Furniture,5,12000.0,Nisha,Card,Cancelled,60000.0
+1065,2026-09-06,Sneha Kapoor,Faridabad,Desk,Furniture,2,12000.0,Ravi,Card,Delivered,24000.0
+1066,2026-06-13,Simran Kaur,Noida,Keyboard,Electronics,3,1500.0,Meera,UPI,Returned,4500.0
+1067,2026-04-20,Rahul Gupta,Lucknow,Office Chair,Furniture,6,9350.0,Meera,Net Banking,Delivered,56100.0
+1068,2026-04-16,Riya Roy,Lucknow,USB Cable,Accessories,1,275.0,Meera,Net Banking,Delivered,275.0
+1069,2026-06-30,Pooja Yadav,Lucknow,Backpack,Accessories,7,1980.0,Nisha,UPI,Pending,13860.0
+1070,2026-04-23,Karan Malhotra,Lucknow,Desk,Furniture,1,12600.0,Sonia,Net Banking,Returned,12600.0
+1071,2026-03-26,Manish Saini,Gurugram,Notebook,Stationery,1,84.0,Kunal,Cash,Delivered,84.0
+1072,2026-11-26,Riya Roy,Gurugram,Backpack,Accessories,8,1800.0,Amit,Card,Pending,14400.0
+1073,2026-06-17,Rohan Mehta,Chandigarh,Smartphone,Electronics,6,23100.0,Sonia,Net Banking,Delivered,138600.0
+1074,2026-02-11,Kavya Nair,Delhi,Printer Paper,Stationery,1,350.0,Ravi,Cash,Returned,350.0
+1075,2026-01-21,Aarav Sharma,Ghaziabad,Monitor,Electronics,1,13200.0,Ravi,UPI,Delivered,13200.0
+1076,2026-08-31,Neha Singh,Pune,Monitor,Electronics,8,12000.0,Sonia,UPI,Cancelled,96000.0
+1077,2026-11-07,Neha Singh,Gurugram,Headphones,Electronics,2,2750.0,Amit,Card,Cancelled,5500.0
+1078,2026-07-12,Sahil Khan,Ghaziabad,Mouse,Electronics,4,630.0,Nisha,Card,Returned,2520.0
+1079,2026-11-04,Neha Singh,Pune,Water Bottle,Accessories,1,500.0,Kunal,Net Banking,Returned,500.0
+1080,2026-07-09,Rahul Gupta,Mumbai,Pen Pack,Stationery,6,108.0,Meera,Net Banking,Delivered,648.0
+1081,2026-08-10,Isha Jain,Chandigarh,Printer Paper,Stationery,3,367.5,Ravi,Card,Cancelled,1102.5
